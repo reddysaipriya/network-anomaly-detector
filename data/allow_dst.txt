@@ -1,0 +1,2 @@
+# Destinations allowed to check in regularly (reviewed and approved)
+198.18.0.10   # monitoring SaaS agent, change ticket CHG-1180
